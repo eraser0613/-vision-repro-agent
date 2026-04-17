@@ -1,0 +1,20 @@
+{
+  "projectId": "scaffold-gs",
+  "runId": "2026-04-16-scaffold-gs-r01",
+  "phase": "smoke-validation",
+  "status": "in_progress",
+  "shellTarget": "wsl",
+  "workspaceWindowsPath": "E:\\xiangmu\\vision-repro-agent",
+  "workspaceWslPath": "/mnt/e/xiangmu/vision-repro-agent",
+  "updatedAt": "2026-04-16T10:38:08.229086Z",
+  "notes": [
+    "Target repo local checkout: E:\\xiangmu\\Scaffold-GS @ 59c833b56bbbf510f3f64d40f81721995caced66",
+    "Training dataset: E:\\bag\\0408\\livo_5_0_colmap_sub100",
+    "Derived WSL dataset path: /mnt/e/bag/0408/livo_5_0_colmap_sub100",
+    "WSL access is working via C:\\Program Files\\WSL\\wsl.exe.",
+    "The scaffold_gs environment at /home/a/miniconda3/envs/scaffold_gs is now usable with Python 3.7.13, PyTorch 1.12.1 cu116, ninja, cudatoolkit-dev 11.6, einops, wandb, lpips, laspy, diff_gaussian_rasterization, and simple_knn installed.",
+    "A 1-iteration end-to-end smoke run completed on the provided dataset using reduced smoke settings (--ratio 20 --resolution 8) and wrote artifacts under E:\\xiangmu\\vision-repro-agent\\.claude\\repro\\runs\\2026-04-16-scaffold-gs-r01\\scaffold_end_to_end_smoke_r20.",
+    "The upstream code needed two local compatibility fixes: fallback to zero normals when points3D.ply lacks nx/ny/nz, and replace scaling.prod(dim=1) with explicit multiplication to avoid a PyTorch 1.12.1 cu116 NVRTC reduction failure on RTX 4060 (compute capability 8.9).",
+    "Immediate next action: decide whether to keep using smoke-safe settings for broader validation or upgrade the PyTorch/CUDA stack before attempting a less-reduced or full reproduction."
+  ]
+}

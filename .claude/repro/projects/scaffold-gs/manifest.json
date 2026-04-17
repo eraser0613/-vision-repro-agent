@@ -1,0 +1,39 @@
+{
+  "id": "scaffold-gs",
+  "label": "Scaffold-GS",
+  "family": "3dgs",
+  "source": {
+    "repoUrl": "https://github.com/city-super/Scaffold-GS",
+    "referenceNotes": [
+      "Local checkout: E:\\xiangmu\\Scaffold-GS",
+      "Pinned local commit: 59c833b56bbbf510f3f64d40f81721995caced66"
+    ]
+  },
+  "requirements": {
+    "datasets": [
+      "E:\\bag\\0408\\livo_5_0_colmap_sub100"
+    ],
+    "checkpoints": [],
+    "frameworks": [
+      "colmap",
+      "pytorch",
+      "cuda"
+    ],
+    "python": "3.7.13",
+    "cuda": "11.6"
+  },
+  "defaultShellTarget": "wsl",
+  "intendedOutcome": "smoke_test",
+  "successCriteria": [
+    "The Scaffold-GS environment can be provisioned from environment.yml in WSL.",
+    "The dataset at E:\\bag\\0408\\livo_5_0_colmap_sub100 is accepted as a COLMAP scene.",
+    "A 1-iteration train.py smoke run can start on the dataset without immediate dataset or extension failures.",
+    "The smoke run writes an output directory with cfg_args or point-cloud artifacts."
+  ],
+  "notes": [
+    "Derived WSL dataset path: /mnt/e/bag/0408/livo_5_0_colmap_sub100",
+    "Dataset layout already observed: images/ and sparse/0/ with cameras.txt, images.txt, and points3D.ply.",
+    "Scaffold-GS COLMAP loader accepts PINHOLE and SIMPLE_PINHOLE camera models; this dataset currently reports PINHOLE.",
+    "Next milestone is automated environment deployment and 1-iteration validation, not a full-quality reproduction."
+  ]
+}

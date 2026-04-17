@@ -1,0 +1,13 @@
+node_modules/
+dist/
+*.log
+*.tmp
+*.swp
+
+.claude/repro/cache/
+.claude/repro/runs/*/artifacts/
+
+.DS_Store
+Thumbs.db
+.claude/settings.local.json
+.claude/repro/runs/

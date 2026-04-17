@@ -1,0 +1,19 @@
+{
+  "defaultShellTarget": "wsl",
+  "windowsWorkspaceRoot": "E:\\xiangmu\\vision-repro-agent",
+  "wslWorkspaceRoot": "/mnt/e/xiangmu/vision-repro-agent",
+  "wslDistribution": "Ubuntu-20.04",
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "cudaVersion": null,
+  "pythonVersion": "3.8.10",
+  "condaAvailable": true,
+  "mambaAvailable": false,
+  "dockerAvailable": null,
+  "capturedAt": "2026-04-16T09:43:31.677502Z",
+  "notes": [
+    "WSL access works when invoked via C:\\Program Files\\WSL\\wsl.exe rather than the WindowsApps alias.",
+    "Visible GPU in WSL: GPU 0 NVIDIA GeForce RTX 4060 Laptop GPU.",
+    "Base conda is installed at /home/a/miniconda3.",
+    "scaffold_gs environment creation is in progress from /mnt/e/xiangmu/Scaffold-GS/environment.yml."
+  ]
+}
